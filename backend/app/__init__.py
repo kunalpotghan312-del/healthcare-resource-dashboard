@@ -18,7 +18,7 @@ def create_app(config_class=Config):
     app.register_blueprint(resource_bp)
     app.register_blueprint(patient_bp)
     app.register_blueprint(allocation_bp)
-
+    app.register_blueprint(dashboard_bp)
 
     @app.route("/api/health")
     def health():
